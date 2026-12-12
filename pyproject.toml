@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brain-lab2"
+version = "2.1.0"
+description = "A Tkinter laboratory for visual, textual and audio memory experiments"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "Pillow>=10.0",
+]
+
+[project.optional-dependencies]
+audio = [
+  "sounddevice>=0.4",
+  "soundfile>=0.12",
+]
+
+[project.scripts]
+brain-lab2 = "brain_lab2:main"
+
+[tool.setuptools]
+py-modules = ["brain_lab2"]
